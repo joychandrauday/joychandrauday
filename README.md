@@ -7,7 +7,7 @@
 
 Full-Stack Engineer, KaralaSoft (GarirHat) · Co-founder, G2G Digital · Builder of OwlPrep
 
-[LinkedIn](https://www.linkedin.com/in/joychandraudayy/) · [Portfolio](https://joychandrauday.vercel.app/) · [Email](mailto:joychandraud@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/joychandraudayy/) · [Portfolio](https://joychandrauday.pages.dev/) · [Email](mailto:joychandraud@gmail.com)
 
 </div>
 
